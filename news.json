@@ -1,242 +1,256 @@
 {
   "dept": [
     {
-      "title": "울릉군, 서울 도심에 ‘울릉울릉 겨울산장’ 팝업스토어 운영",
-      "date": "Tue, 01 Dec 2026 16:32:00",
-      "source": "breaknews.com",
-      "url": "http://www.breaknews.com/1255703",
+      "title": "명동에 가로 77m 대형 스크린…롯데백화점 '롯데타운 라이트' 개장",
+      "date": "Wed, 02 Dec 2026 23:20:00",
+      "source": "pennmike.com",
+      "url": "https://www.pennmike.com/news/articleView.html?idxno=133355",
       "sub": ""
     },
     {
-      "title": "고체탈취제 8개 업체 한자리에…숨사이, 올리브영 공동 기획전 참여",
-      "date": "Tue, 01 Dec 2026 16:30:00",
-      "source": "nbntv.co.kr",
-      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028251",
-      "sub": ""
-    },
-    {
-      "title": "무신사, 키움 히어로즈 차기 후원사로 유력…스포츠 시장 진출",
-      "date": "Tue, 01 Dec 2026 16:29:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.news1.kr/industry/distribution/6372289",
-      "sub": ""
-    },
-    {
-      "title": "[유통 레이더] 아모레퍼시픽·무신사·여기어때, 고객 공략 확대…바디...",
-      "date": "Tue, 01 Dec 2026 16:20:00",
-      "source": "thevaluenews.co.kr",
-      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203866",
-      "sub": ""
-    },
-    {
-      "title": "고객이 기부한 패딩 6000벌의 변신···현대백화점, 취약계층 아동에 머...",
-      "date": "Tue, 01 Dec 2026 16:16:00",
-      "source": "smartbizn.com",
-      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161159",
-      "sub": ""
-    },
-    {
-      "title": "고객이 기부한 패딩의 변신…현대백화점, 아동용 머플러 2000개 기부",
-      "date": "Tue, 01 Dec 2026 16:14:00",
-      "source": "thefirstmedia.net",
-      "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215251",
-      "sub": ""
-    },
-    {
-      "title": "[유통 레이더] 매일유업·한섬·현대백화점, 고객 접점 확대… 박진영 ...",
-      "date": "Tue, 01 Dec 2026 16:14:00",
-      "source": "thevaluenews.co.kr",
-      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203883",
-      "sub": ""
-    },
-    {
-      "title": "롯데백화점, 프리미엄 뷰티 PB '엘트리넬' 론칭…화장품 사업 확장",
-      "date": "Tue, 01 Dec 2026 16:14:00",
-      "source": "thefirstmedia.net",
-      "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215216",
-      "sub": ""
-    },
-    {
-      "title": "동국제약 '멜라셋·마데카 크림', 올리브영 어워즈 선정…오는 5일까지...",
-      "date": "Tue, 01 Dec 2026 16:14:00",
+      "title": "동아제약 '오쏘몰 이뮨', 올리브영 어워즈서 5년 연속 1위…한정 기획팩...",
+      "date": "Wed, 02 Dec 2026 22:38:00",
       "source": "bizwnews.com",
-      "url": "http://www.bizwnews.com/news/articleView.html?idxno=153815",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=154015",
       "sub": ""
     },
     {
-      "title": "롯데백화점, 프리미엄 홈뷰티 브랜드 '엘트리넬' 론칭",
-      "date": "Tue, 01 Dec 2026 16:10:00",
-      "source": "cnbnews.com",
-      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026084",
+      "title": "롯데백화점 전주점, 도지사 표창 수상…지역 상생 공로 인정받아",
+      "date": "Wed, 02 Dec 2026 22:30:00",
+      "source": "hansbiz.co.kr",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889769",
+      "sub": ""
+    },
+    {
+      "title": "[신세계백화점] 모네 서거 100주년 특별전·장 줄리앙 개인전 개최…사...",
+      "date": "Wed, 02 Dec 2026 22:24:00",
+      "source": "webeconomy.co.kr",
+      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2401318",
+      "sub": ""
+    },
+    {
+      "title": "라이카, 롯데백화점 부산본점에 신규 스토어⋯부산 두 번째 매장",
+      "date": "Wed, 02 Dec 2026 22:06:00",
+      "source": "autodaily.co.kr",
+      "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602678",
+      "sub": ""
+    },
+    {
+      "title": "[최낙삼] 무신사의 3차원적 확장과 K패션이 나아갈 길",
+      "date": "Wed, 02 Dec 2026 22:04:00",
+      "source": "apparelnews.co.kr",
+      "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229372",
+      "sub": ""
+    },
+    {
+      "title": "올리브영, 개인정보 790명 유출… 내 정보도 털렸을까?",
+      "date": "Wed, 02 Dec 2026 22:00:00",
+      "source": "ggilbo.com",
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1195956",
+      "sub": ""
+    },
+    {
+      "title": "'2026 올리브영 어워즈' 베러웰니스 수상 제품은? 휴닉 베지어트 '리얼 ...",
+      "date": "Wed, 02 Dec 2026 21:56:00",
+      "source": "woodkorea.co.kr",
+      "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=92973",
+      "sub": ""
+    },
+    {
+      "title": "무신사, 중소 브랜드에 생산자금 5300억원…산업부 장관 표창",
+      "date": "Wed, 02 Dec 2026 21:24:00",
+      "source": "wolyo.co.kr",
+      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321397",
+      "sub": ""
+    },
+    {
+      "title": "올해 첫 '4조 백화점' 나야 나…신세계 강남 vs 롯데 잠실",
+      "date": "Wed, 02 Dec 2026 21:01:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.hankyung.com/article/202612024772g",
       "sub": ""
     }
   ],
   "trend": [
     {
-      "title": "방탄소년단 뷔, 까르띠에 워치&주얼리로 완성한 연말 스타일링",
-      "date": "Tue, 01 Dec 2026 16:18:00",
-      "source": "slist.kr",
-      "url": "https://www.slist.kr/news/articleView.html?idxno=786271",
+      "title": "\"한 달에 샤넬 가방 하나씩 사라진다\"…'15세 피겨 천재' 키우는 데 월 ...",
+      "date": "Wed, 02 Dec 2026 23:00:00",
+      "source": "m.sports.naver.com",
+      "url": "https://www.xportsnews.com/article/2225301",
       "sub": ""
     },
     {
-      "title": "“사교계 최고의 결혼식” 주목 1년 만에…명품 ‘지방시 가문 韓며느리...",
-      "date": "Tue, 01 Dec 2026 16:17:00",
+      "title": "글로벌 유명 화장품 브랜드들, 연말 고객 잡기 총력",
+      "date": "Wed, 02 Dec 2026 22:56:00",
+      "source": "meconomynews.com",
+      "url": "https://www.meconomynews.com/news/articleView.html?idxno=204436",
+      "sub": ""
+    },
+    {
+      "title": "[신세계백화점] 모네 서거 100주년 특별전·장 줄리앙 개인전 개최…사...",
+      "date": "Wed, 02 Dec 2026 22:24:00",
+      "source": "webeconomy.co.kr",
+      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2401318",
+      "sub": ""
+    },
+    {
+      "title": "아르마니 지분 매각 윤곽…로레알이 10% 인수 추진",
+      "date": "Wed, 02 Dec 2026 22:02:00",
+      "source": "apparelnews.co.kr",
+      "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229368",
+      "sub": ""
+    },
+    {
+      "title": "김건희 '매관매직' 내일 대법 선고...징역 5년 유지될까",
+      "date": "Wed, 02 Dec 2026 21:57:00",
       "source": "n.news.naver.com",
-      "url": "https://www.seoul.co.kr/news/international/2026/12/01/20261201500232?wlog_tag3=naver",
+      "url": "https://www.ytn.co.kr/_ln/0103_202612022157217871",
       "sub": ""
     },
     {
-      "title": "명품 가격 인하에 소비까지 둔화···백화점3사, 수익성 방어 총력",
-      "date": "Tue, 01 Dec 2026 16:05:00",
-      "source": "seoulfn.com",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644500",
-      "sub": ""
-    },
-    {
-      "title": "12월마다 빛나는 도시들…왜 우리는 '반짝이는 것'에 끌릴까 [조수민의...",
-      "date": "Tue, 01 Dec 2026 15:56:00",
+      "title": "김건희 '매관매직' 내일 대법 선고...징역 5년 유지될까",
+      "date": "Wed, 02 Dec 2026 18:39:00",
       "source": "n.news.naver.com",
-      "url": "https://www.hankyung.com/article/202611200100i",
+      "url": "https://www.ytn.co.kr/_ln/0103_202612021839334722",
       "sub": ""
     },
     {
-      "title": "'문재완 ♥' 이지혜, 결혼 앞둔 스태프에게 '통 큰 플렉'…\"50만 원 보태...",
-      "date": "Tue, 01 Dec 2026 15:55:00",
-      "source": "m.entertain.naver.com",
-      "url": "https://mhnse.com/news/articleView.html?idxno=1718529",
+      "title": "김건희 '매관매직' 상고심 3일 생중계...불출석 전망",
+      "date": "Wed, 02 Dec 2026 17:08:00",
+      "source": "youthdaily.co.kr",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=230660",
       "sub": ""
     },
     {
-      "title": "까르띠에, 메종 청담서 세 번째 연말 파티",
-      "date": "Tue, 01 Dec 2026 15:52:00",
-      "source": "ktnews.com",
-      "url": "http://www.ktnews.com/news/articleView.html?idxno=150559",
+      "title": "패션의 본고장 프랑스, 순환패션을 산업으로 키운다 [글로벌 이슈]",
+      "date": "Wed, 02 Dec 2026 15:30:00",
+      "source": "futurechosun.com",
+      "url": "https://futurechosun.com/?p=168491",
       "sub": ""
     },
     {
-      "title": "정유경 신세계 회장 '독립경영' 첫발...'프리미엄' 앞세워 이커머스 재...",
-      "date": "Tue, 01 Dec 2026 15:44:00",
-      "source": "insightkorea.co.kr",
-      "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260181",
-      "sub": ""
-    },
-    {
-      "title": "루이비통 '3년 역성장'에 CEO 바꿨다 : 새 수장 다미앵 베르트랑은 장인...",
-      "date": "Tue, 01 Dec 2026 15:20:00",
-      "source": "huffingtonpost.kr",
-      "url": "https://www.huffingtonpost.kr/article/262558",
-      "sub": ""
-    },
-    {
-      "title": "옷에 브랜드 역사·서울 감성 입혔다…패션업계, 겨울 마케팅 차별화 [...",
-      "date": "Tue, 01 Dec 2026 14:07:00",
+      "title": "베르사체 품은 프라다, 이름도 바꿔…새 간판은 ‘1913’",
+      "date": "Wed, 02 Dec 2026 15:13:00",
       "source": "n.news.naver.com",
-      "url": "https://www.segye.com/newsView/20261201511214?OutUrl=naver",
+      "url": "https://www.sedaily.com/article/20121839?ref=naver",
       "sub": ""
     },
     {
-      "title": "\"명품, 안 팔려도 너무 안 팔려\"…곤두박질 루이비통, '중대 결단'",
-      "date": "Tue, 01 Dec 2026 13:46:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03158646645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "title": "2,500만 원짜리 시계를 닮은 24만 원대 타이맥스 신제품",
+      "date": "Wed, 02 Dec 2026 14:51:00",
+      "source": "gqkorea.co.kr",
+      "url": "https://www.gqkorea.co.kr/2026/12/02/2500%eb%a7%8c-%ec%9b%90%ec%a7%9c%eb%a6%ac-%ec%8b%9c%ea%b3%84%eb%a5%bc-%eb%8b%ae%ec%9d%80-24%eb%a7%8c-%ec%9b%90%eb%8c%80-%ed%83%80%ec%9d%b4%eb%a7%a5%ec%8a%a4-%ec%8b%a0%ec%a0%9c%ed%92%88/?utm_source=naver&utm_medium=partnership",
       "sub": ""
     }
   ],
   "rate": [
     {
-      "title": "영주시, '레일로드+ 어워드' 국내 최고 여행지 대상…3년 연속 수상",
-      "date": "Tue, 01 Dec 2026 16:30:00",
-      "source": "shinailbo.co.kr",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090089",
-      "sub": ""
-    },
-    {
-      "title": "목포시, 내년 예산 1조733억원…민생·미래산업 '방점'",
-      "date": "Tue, 01 Dec 2026 16:30:00",
-      "source": "shinailbo.co.kr",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090081",
-      "sub": ""
-    },
-    {
-      "title": "속초시, 민선 9기 첫 조직개편…AI·고향사랑기부 전담조직 신설",
-      "date": "Tue, 01 Dec 2026 16:28:00",
+      "title": "[사진기자의 사談진談/신원건]불완전한 인간의 손길이 매력이 되는 시대",
+      "date": "Wed, 02 Dec 2026 23:07:00",
       "source": "n.news.naver.com",
-      "url": "https://www.news1.kr/local/kangwon/6372285",
+      "url": "https://www.donga.com/news/Opinion/article/all/20261202/135133580/2",
       "sub": ""
     },
     {
-      "title": "Who’s on Kim Jong-un’s train? Entourage offers clues for his 1st state...",
-      "date": "Tue, 01 Dec 2026 16:16:00",
-      "source": "koreatimes.co.kr",
-      "url": "https://www.koreatimes.co.kr/path/A2026120115220005312",
+      "title": "'경남은 공연중' 170개 행사 정보 제공",
+      "date": "Wed, 02 Dec 2026 22:56:00",
+      "source": "gnmaeil.com",
+      "url": "http://www.gnmaeil.com/news/articleView.html?idxno=600064",
       "sub": ""
     },
     {
-      "title": "방한 관광객 1%도 안 되는 럭셔리 고객, 카드 결제액 18% 차지",
-      "date": "Tue, 01 Dec 2026 16:14:00",
-      "source": "ziksir.com",
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=155289",
+      "title": "완도군, 관광객 5만여 명 유치·77억 원 소비 창출",
+      "date": "Wed, 02 Dec 2026 22:50:00",
+      "source": "thebigdata.co.kr",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612021633006033e91b94b033_23",
       "sub": ""
     },
     {
-      "title": "2026년 러시아 관광산업 정보",
-      "date": "Tue, 01 Dec 2026 16:14:00",
-      "source": "dream.kotra.or.kr",
-      "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=200&CONTENTS_NO=1&bbsGbn=403&bbsSn=403&pNttSn=245377",
+      "title": "고흥군, 지방소멸대응기금 100억 원 확보...\"지역 활력 사업 추진\"",
+      "date": "Wed, 02 Dec 2026 22:48:00",
+      "source": "thebigdata.co.kr",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612021628334812e91b94b033_23",
       "sub": ""
     },
     {
-      "title": "K-콘텐츠 넘어 K-컬처로…선전서 한·중 문화교류 확대",
-      "date": "Tue, 01 Dec 2026 16:12:00",
-      "source": "asiatoday.co.kr",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000426",
-      "sub": ""
-    },
-    {
-      "title": "Kim Jong-un's train reaches Beijing for his first state visit to China",
-      "date": "Tue, 01 Dec 2026 15:56:00",
+      "title": "(7th LD) N. Korea's Kim, Xi agree on jointly defending sovereignty, secur...",
+      "date": "Wed, 02 Dec 2026 22:16:00",
       "source": "n.news.naver.com",
-      "url": "https://www.koreajoongangdaily.com/korea/kim-jonguns-train-reaches-beijing-for-his-first-state-visit-to-china/13000382",
+      "url": "https://en.yna.co.kr/view/AEN20261202001456315?input=2106m",
       "sub": ""
     },
     {
-      "title": "[여행업계 이모저모] K-관광기념품 판촉부터 해외 쇼핑·나눔 여행까지...",
-      "date": "Tue, 01 Dec 2026 15:46:00",
-      "source": "bizwnews.com",
-      "url": "http://www.bizwnews.com/news/articleView.html?idxno=153865",
+      "title": "경남도의회 문화복지위, 대규모 관광개발사업 재정 부담·운영비 집중 ...",
+      "date": "Wed, 02 Dec 2026 21:50:00",
+      "source": "mhns.co.kr",
+      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771450",
       "sub": ""
     },
     {
-      "title": "[ED] Kim Jong-un's China visit should pave way for US-NK talks",
-      "date": "Tue, 01 Dec 2026 15:42:00",
-      "source": "koreatimes.co.kr",
-      "url": "https://www.koreatimes.co.kr/path/A2026113010420001370",
+      "title": "국민연금, 해외 동포 찾아가 사회보장협정 알린다",
+      "date": "Wed, 02 Dec 2026 21:22:00",
+      "source": "breaknews.com",
+      "url": "http://www.breaknews.com/1256224",
+      "sub": ""
+    },
+    {
+      "title": "강·산·땅에 입힌 K-아트…관광공사, 광고대상서 세 번째 정상",
+      "date": "Wed, 02 Dec 2026 21:13:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.newsis.com/view/NISX20261202_0003893282",
+      "sub": ""
+    },
+    {
+      "title": "'I love Korea': How Warren Buffett found bargains in Korean stocks",
+      "date": "Wed, 02 Dec 2026 20:25:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.koreajoongangdaily.com/business/i-love-korea-how-warren-buffett-found-bargains-in-korean-stocks/13002974",
+      "sub": ""
+    },
+    {
+      "title": "한국관광공사 '2026 대한민국광고대상' 대상",
+      "date": "Wed, 02 Dec 2026 18:29:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.pressian.com/pages/articles/2026120218214528260?utm_source=naver&utm_medium=search",
       "sub": ""
     }
   ],
   "asset": [
     {
-      "title": "[KDF 시황] 코스피 1.21% 상승 마감… 외국인 9331억 순매수에 4거래일 연...",
-      "date": "Tue, 01 Dec 2026 16:32:00",
-      "source": "kdfnews.com",
-      "url": "http://www.kdfnews.com/news/articleView.html?idxno=191670",
+      "title": "코스피, 외인 순매수세에 상승 마감",
+      "date": "Wed, 02 Dec 2026 23:04:00",
+      "source": "betanews.net",
+      "url": "https://www.betanews.net/article/view/beta202612020118",
       "sub": ""
     },
     {
-      "title": "코스피지수, 외국인 순매수로 1.21% 상승",
-      "date": "Tue, 01 Dec 2026 16:32:00",
-      "source": "viewsnnews.com",
-      "url": "https://www.viewsnnews.com/article?q=240072",
+      "title": "채소·과일값 떨어지자…지난달 소비자물가 2.7%",
+      "date": "Wed, 02 Dec 2026 22:35:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.hankyung.com/article/202612023648i",
       "sub": ""
     },
     {
-      "title": "코스피, 외국인 매수에 5,284선 안착…반도체 앞세워 나흘째 상승",
-      "date": "Tue, 01 Dec 2026 16:30:00",
-      "source": "jemin.com",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=849117",
+      "title": "엘앤에프, 코스피 외국인 매도 1위…기관까지 581억원",
+      "date": "Wed, 02 Dec 2026 22:32:00",
+      "source": "vegannews.co.kr",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=415313",
+      "sub": ""
+    },
+    {
+      "title": "제주 소비자물가 2.6% 상승…교통·공업제품 가격 오름세",
+      "date": "Wed, 02 Dec 2026 21:53:00",
+      "source": "n.news.naver.com",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728686&ref=A",
+      "sub": ""
+    },
+    {
+      "title": "울산 소비자물가 두달째 3%↑ 11월 120.50…전국 평균 상회",
+      "date": "Wed, 02 Dec 2026 21:42:00",
+      "source": "ulsanpress.net",
+      "url": "https://www.ulsanpress.net/news/articleView.html?idxno=588182",
       "sub": ""
     }
   ],
-  "updated": "2026.12.01 16:34"
+  "updated": "2026.12.02 23:21"
 }
