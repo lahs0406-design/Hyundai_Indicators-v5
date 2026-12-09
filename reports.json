@@ -1,6 +1,24 @@
 {
   "hri": [
     {
+      "title": "수출 두 배인데 소비는 뒷걸음",
+      "date": "Wed, 09 Dec 2026 00:00:00",
+      "source": "gjdream.com",
+      "url": "http://www.gjdream.com/news/articleView.html?idxno=674997"
+    },
+    {
+      "title": "나라 살림 늘었지만 가계는 '뒷걸음'",
+      "date": "Tue, 08 Dec 2026 17:30:00",
+      "source": "newstomato.com",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1323438&inflow=N"
+    },
+    {
+      "title": "경상흑자 4.3배 늘어도 가계 실질소득 2.1% 감소⋯반도체 낙수효과 한계",
+      "date": "Tue, 08 Dec 2026 16:01:00",
+      "source": "n.news.naver.com",
+      "url": "http://www.inews24.com/view/2035095"
+    },
+    {
       "title": "‘돈’되는 프로야구, 1277만 관중이 움직인 지역경제 [쿠키 초점]",
       "date": "Tue, 08 Dec 2026 06:02:00",
       "source": "kukinews.com",
@@ -41,151 +59,139 @@
       "date": "Tue, 01 Dec 2026 06:00:00",
       "source": "n.news.naver.com",
       "url": "https://www.khan.co.kr/article/202612010600091"
-    },
-    {
-      "title": "트럼프, 관세 압박 재개...북, 전술핵 위협 노골화",
-      "date": "Sat, 28 Nov 2026 10:28:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.ytn.co.kr/_ln/0104_202611281028306733"
-    },
-    {
-      "title": "\"수출 1조달러? 그게 무슨 소용!\"…나라만 부자, 국민은 가난",
-      "date": "Fri, 27 Nov 2026 13:31:00",
-      "source": "n.news.naver.com",
-      "url": "https://news.jtbc.co.kr/article/NB12330159?influxDiv=NAVER"
-    },
-    {
-      "title": "[스타트 경제] \"내년 성장률 4.1%\" 반도체가 끌어올린 금리...같은 날 가...",
-      "date": "Fri, 27 Nov 2026 07:17:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.ytn.co.kr/_ln/0102_202611270717153806"
     }
   ],
   "kdi": [
     {
-      "title": "KDI \"반도체 수출은 급증, 소비는 뒷걸음\"...한국 경제 양극화 심화",
-      "date": "Tue, 08 Dec 2026 14:30:00",
-      "source": "ppss.kr",
-      "url": "https://www.ppss.kr/news/articleView.html?idxno=325492"
+      "title": "韓 성장률 3.8~3.9%로 수렴…내년 전망은 '최대 1%p' 엇갈려(종합)",
+      "date": "Wed, 09 Dec 2026 11:18:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02791286645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
     },
     {
-      "title": "중동전쟁 장기화에도 원유 수급 개선...산업부, \"원유 85%·나프타 수요...",
-      "date": "Tue, 08 Dec 2026 13:32:00",
-      "source": "joongangenews.com",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569663"
+      "title": "국내외 연구기관들, 한국경제 성장률 전망치 잇달아 상향 조정",
+      "date": "Wed, 09 Dec 2026 10:56:00",
+      "source": "weeklytrade.co.kr",
+      "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102696"
     },
     {
-      "title": "KDI \"韓 경제, AI 인프라 투자 중심 경기 확장 지속\"",
-      "date": "Tue, 08 Dec 2026 12:58:00",
-      "source": "newsworks.co.kr",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905934"
+      "title": "ADB, 한국 성장률 전망 또 상향…올해 3.8%·내년 3.2% 제시",
+      "date": "Wed, 09 Dec 2026 10:26:00",
+      "source": "queen.co.kr",
+      "url": "http://www.queen.co.kr/news/articleView.html?idxno=467649"
     },
     {
-      "title": "KDI \"AI 인프라 중심 경기 확장 국면이지만…소비 개선세 약화\"",
-      "date": "Tue, 08 Dec 2026 12:02:00",
+      "title": "\"반도체 호조\"···ADB, 올해 韓 성장률 3.2→3.8% 상향",
+      "date": "Wed, 09 Dec 2026 10:21:00",
+      "source": "seoulfn.com",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645332"
+    },
+    {
+      "title": "ADB, 올해 한국 성장률 3.2% →3.8% 상향…내년은 3.2% 전망",
+      "date": "Wed, 09 Dec 2026 10:14:00",
+      "source": "seouleconews.com",
+      "url": "http://www.seouleconews.com/news/articleView.html?idxno=95533"
+    },
+    {
+      "title": "KDI·브루킹스 \"세계경제 분절 위험 커져…다자기구 개혁 필요\"",
+      "date": "Wed, 09 Dec 2026 10:00:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.yna.co.kr/view/AKR20261209045700002?input=1195m"
+    },
+    {
+      "title": "ADB, 올해 한국 성장률 3.2% → 3.8% 상향…내년은 3.2% 전망",
+      "date": "Wed, 09 Dec 2026 09:44:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.seoul.co.kr/news/economy/2026/12/09/20261209500031?wlog_tag3=naver"
+    },
+    {
+      "title": "Innovation beyond the 52-hour workweek (KOR)",
+      "date": "Wed, 09 Dec 2026 09:33:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.koreajoongangdaily.com/bilingual-news/innovation-beyond-the-52hour-workweek-kor/13013452"
+    },
+    {
+      "title": "ADB, 韓 성장률 올해 3.2→3.8%·내년 2.3→ 3.2% 상향",
+      "date": "Wed, 09 Dec 2026 09:02:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.news1.kr/economy/trend/6380581"
+    },
+    {
+      "title": "ADB, 韓성장률 올해 3.8%·내년 3.2%로 상향…AI 반도체 호황",
+      "date": "Wed, 09 Dec 2026 09:02:00",
       "source": "news.einfomax.co.kr",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448536"
-    },
-    {
-      "title": "KDI도 \"경기 확장\"…소비는 \"회복세 약화\", 정부 '완만한 개선'과 다른 ...",
-      "date": "Tue, 08 Dec 2026 12:00:00",
-      "source": "n.news.naver.com",
-      "url": "http://www.inews24.com/view/2034944"
-    },
-    {
-      "title": "[사설] “中, 세계 제조업 30% 장악”…52시간제 유연화 결단할 때",
-      "date": "Tue, 08 Dec 2026 11:09:00",
-      "source": "n.news.naver.com",
-      "url": "https://biz.heraldcorp.com/article/10962335?ref=naver"
-    },
-    {
-      "title": "'WGBI 편입 후 KTB의 도약'…재경부·연합인포맥스, 오늘 국채 컨퍼런스",
-      "date": "Tue, 08 Dec 2026 10:02:00",
-      "source": "news.einfomax.co.kr",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448485"
-    },
-    {
-      "title": "이상식 의원, 용인 처인 철도 대안으로 JTX·신분당선 연장 제시",
-      "date": "Tue, 08 Dec 2026 09:02:00",
-      "source": "gukjenews.com",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3775231"
-    },
-    {
-      "title": "돈줄 마른 전주시, 빚 갚으려 대형사업도 복지도 줄인다",
-      "date": "Tue, 08 Dec 2026 08:37:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.yna.co.kr/view/AKR20261208029200055?input=1195m"
-    },
-    {
-      "title": "일감 몰려도 더 일 못하는 韓…획일적 52시간제의 그늘 [Pick코노미]",
-      "date": "Tue, 08 Dec 2026 07:14:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.sedaily.com/article/20123893?ref=naver"
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448675"
     }
   ],
   "bok": [
     {
-      "title": "\"원화 강세·엔저 현상에 일본인 한국 여행 '그림의 떡' 될라\"",
-      "date": "Tue, 08 Dec 2026 14:28:00",
+      "title": "[인터뷰] S&P \"한은 추가 금리 인상 없을 것…초과 세수 활용이 중요\"",
+      "date": "Wed, 09 Dec 2026 11:02:00",
+      "source": "news.einfomax.co.kr",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448726"
+    },
+    {
+      "title": "AI 비관론 커지는 월가…반도체 눈높이 줄줄이 낮췄다",
+      "date": "Wed, 09 Dec 2026 11:01:00",
       "source": "n.news.naver.com",
-      "url": "https://www.ytn.co.kr/_ln/0104_202612081428028632"
+      "url": "https://www.sedaily.com/article/20124539?ref=naver"
     },
     {
-      "title": "한국인은 엔저 특수, 일본인은 해외여행도 사치 … 환율에 엇갈린 한일...",
-      "date": "Tue, 08 Dec 2026 14:06:00",
-      "source": "newdaily.co.kr",
-      "url": "https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850200.html"
-    },
-    {
-      "title": "820원마저 밑돈 원·엔 환율, 얼마나 더 떨어질까",
-      "date": "Tue, 08 Dec 2026 13:28:00",
-      "source": "etoday.co.kr",
-      "url": "https://www.etoday.co.kr/news/view/2658235"
-    },
-    {
-      "title": "'포모'에서 '포고'로…주식·비트코인 급락에 은행 예금 1037조원 돌파",
-      "date": "Tue, 08 Dec 2026 13:25:00",
-      "source": "polinews.co.kr",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750237"
-    },
-    {
-      "title": "우리금융硏 \"美 금리 인상에도 연말 환율 1325원·코스피 5500 전망\"",
-      "date": "Tue, 08 Dec 2026 13:25:00",
-      "source": "polinews.co.kr",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750232"
-    },
-    {
-      "title": "김진일 금통위원 \"금리 결정 회의 축소 필요성 낮아…점도표 유지에 긍...",
-      "date": "Tue, 08 Dec 2026 13:25:00",
-      "source": "polinews.co.kr",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750240"
-    },
-    {
-      "title": "달러화, 연초 저점 대비 10% 반등…AI 호황·美 통화긴축에 강달러 귀환",
-      "date": "Tue, 08 Dec 2026 13:24:00",
-      "source": "polinews.co.kr",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750233"
-    },
-    {
-      "title": "[메트로 AM뉴스] 법무부, 촉법소년 기준 연령 14세→13세 하향 추진 외",
-      "date": "Tue, 08 Dec 2026 13:16:00",
-      "source": "metroseoul.co.kr",
-      "url": "https://www.metroseoul.co.kr/article/20261208500293"
-    },
-    {
-      "title": "10월 503.6억달러 ‘역대 2위’ “경상흑자 年5000억달러 간다”",
-      "date": "Tue, 08 Dec 2026 11:37:00",
+      "title": "증시 급락에 명품 소비도 '주춤'…백화점 고성장 제동 우려",
+      "date": "Wed, 09 Dec 2026 10:53:00",
       "source": "n.news.naver.com",
-      "url": "https://biz.heraldcorp.com/article/10962465?ref=naver"
+      "url": "https://news.tf.co.kr/read/economy/2398719.htm"
     },
     {
-      "title": "\"원화 강세·엔저 현상에 일본인 한국행도 '그림의 떡' 될라\"",
-      "date": "Tue, 08 Dec 2026 11:19:00",
+      "title": "[시선집중] 박홍근 “초과세수 국민배당, 검토 無. 내년 예산, 민생 안정...",
+      "date": "Wed, 09 Dec 2026 10:15:00",
       "source": "n.news.naver.com",
-      "url": "https://www.yna.co.kr/view/AKR20261208083200073?input=1195m"
+      "url": "https://n.news.naver.com/mnews/article/214/0001540945?sid=100"
+    },
+    {
+      "title": "[신윤우의 외환분석] 느슨해진 환시에 긴장감 줄 FOMC",
+      "date": "Wed, 09 Dec 2026 09:58:00",
+      "source": "news.einfomax.co.kr",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448700"
+    },
+    {
+      "title": "[노현우의 채권분석] 신현송에 머스크까지…딜러들도 바라는 시나리오",
+      "date": "Wed, 09 Dec 2026 09:56:00",
+      "source": "news.einfomax.co.kr",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448699"
+    },
+    {
+      "title": "기업 곳간 56% 불어날 때 가계 몫은 10%P 뚝…‘반도체 온기’ 왜 내 통...",
+      "date": "Wed, 09 Dec 2026 09:55:00",
+      "source": "n.news.naver.com",
+      "url": "https://biz.heraldcorp.com/article/10963539?ref=naver"
+    },
+    {
+      "title": "아시아개발은행, 내년 韓 경제성장률 3.2%…0.9%p 상향 조정",
+      "date": "Wed, 09 Dec 2026 09:44:00",
+      "source": "taxtimes.co.kr",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=278160"
+    },
+    {
+      "title": "ADB, 한국 올해 성장률 3.8%·내년 3.2%로 상향",
+      "date": "Wed, 09 Dec 2026 09:28:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.imaeil.com/page/view/2026120909271389330"
+    },
+    {
+      "title": "ADB, 올해 한국 성장률 3.8%로 상향…내년 3.2% 전망",
+      "date": "Wed, 09 Dec 2026 09:18:00",
+      "source": "ajunews.com",
+      "url": "https://www.ajunews.com/view/20261209090156560"
     }
   ],
   "kiep": [
+    {
+      "title": "대구·경북 올해 수출 동반 반등… 대구 100억 달러 회복, 경북 450억 달...",
+      "date": "Tue, 08 Dec 2026 16:20:00",
+      "source": "straightnews.co.kr",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317217"
+    },
     {
       "title": "2027년 수출 1조 4,000억 달러 전망… 반도체·선박 호조 속 무역수지 5,...",
       "date": "Tue, 08 Dec 2026 10:24:00",
@@ -239,15 +245,15 @@
       "date": "Mon, 23 Nov 2026 15:28:00",
       "source": "jasm.co.kr",
       "url": "https://www.jasm.co.kr/news/view/326193/?sc=Naver"
-    },
-    {
-      "title": "산업연구원 “내년 수출 1조 3천억 달러…반도체 비중 51% 전망”",
-      "date": "Mon, 23 Nov 2026 15:28:00",
-      "source": "n.news.naver.com",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8720061&ref=A"
     }
   ],
   "kif": [
+    {
+      "title": "KTB컨퍼런스 \"WGBI 편입 마친 韓국채시장…투자 기반 확대·구조개선 과...",
+      "date": "Tue, 08 Dec 2026 18:40:00",
+      "source": "news.einfomax.co.kr",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448606"
+    },
     {
       "title": "도널드 트럼프 관세·AI 쇼크...코스피 요동",
       "date": "Sun, 06 Dec 2026 10:04:00",
@@ -301,13 +307,7 @@
       "date": "Mon, 16 Nov 2026 09:44:00",
       "source": "sisacast.kr",
       "url": "http://www.sisacast.kr/news/articleView.html?idxno=101954"
-    },
-    {
-      "title": "3분기 순이익 70% 급감…한투증권 ‘김성환호’ 험난한 겨울나기",
-      "date": "Fri, 13 Nov 2026 17:32:00",
-      "source": "ilyo.co.kr",
-      "url": "https://ilyo.co.kr/?ac=article_view&entry_id=513606"
     }
   ],
-  "updated": "2026.12.08 14:34"
+  "updated": "2026.12.09 11:19"
 }
