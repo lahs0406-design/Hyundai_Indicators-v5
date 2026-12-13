@@ -19623,9 +19623,19 @@
             "d": 10,
             "temp": 6.8,
             "rain": 8.8
+          },
+          {
+            "d": 11,
+            "temp": 7.6,
+            "rain": 0.0
+          },
+          {
+            "d": 12,
+            "temp": 6.4,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 10.4,
+        "avg_temp": 9.9,
         "max_temp": 13.9,
         "total_rain": 128.0,
         "rain_days": 7
@@ -24330,9 +24340,14 @@
             "d": 11,
             "temp": 4.4,
             "rain": 0.0
+          },
+          {
+            "d": 12,
+            "temp": 2.5,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 7.8,
+        "avg_temp": 7.3,
         "max_temp": 11.1,
         "total_rain": 101.0,
         "rain_days": 6
@@ -29017,12 +29032,22 @@
             "d": 10,
             "temp": 7.5,
             "rain": 9.0
+          },
+          {
+            "d": 11,
+            "temp": 8.0,
+            "rain": 0.2
+          },
+          {
+            "d": 12,
+            "temp": 7.0,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 11.7,
+        "avg_temp": 11.0,
         "max_temp": 16.3,
-        "total_rain": 91.1,
-        "rain_days": 6
+        "total_rain": 91.3,
+        "rain_days": 7
       }
     },
     "daejeon": {
@@ -33719,9 +33744,14 @@
             "d": 11,
             "temp": 5.7,
             "rain": 0.2
+          },
+          {
+            "d": 12,
+            "temp": 4.6,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 9.1,
+        "avg_temp": 8.7,
         "max_temp": 13.6,
         "total_rain": 109.9,
         "rain_days": 8
@@ -38411,9 +38441,14 @@
             "d": 11,
             "temp": 7.5,
             "rain": 0.0
+          },
+          {
+            "d": 12,
+            "temp": 6.6,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 11.6,
+        "avg_temp": 11.2,
         "max_temp": 16.0,
         "total_rain": 107.5,
         "rain_days": 7
