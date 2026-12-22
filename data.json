@@ -2717,6 +2717,10 @@
     {
       "ym": "20261221",
       "val": 5290.34
+    },
+    {
+      "ym": "20261222",
+      "val": 5173.41
     }
   ],
   "fx": [
@@ -10298,12 +10302,17 @@
             "d": 20,
             "temp": -1.8,
             "rain": 0.0
+          },
+          {
+            "d": 21,
+            "temp": -1.5,
+            "rain": 0.1
           }
         ],
-        "avg_temp": 5.5,
+        "avg_temp": 5.2,
         "max_temp": 10.8,
-        "total_rain": 120.3,
-        "rain_days": 9
+        "total_rain": 120.4,
+        "rain_days": 10
       }
     },
     "busan": {
@@ -15030,12 +15039,22 @@
             "d": 19,
             "temp": 6.3,
             "rain": 0.0
+          },
+          {
+            "d": 20,
+            "temp": 3.8,
+            "rain": 4.1
+          },
+          {
+            "d": 21,
+            "temp": 4.0,
+            "rain": 0.4
           }
         ],
-        "avg_temp": 11.0,
+        "avg_temp": 10.3,
         "max_temp": 15.8,
-        "total_rain": 85.1,
-        "rain_days": 11
+        "total_rain": 89.6,
+        "rain_days": 13
       }
     },
     "daegu": {
@@ -19782,12 +19801,17 @@
             "d": 20,
             "temp": 2.1,
             "rain": 2.0
+          },
+          {
+            "d": 21,
+            "temp": 2.8,
+            "rain": 0.2
           }
         ],
-        "avg_temp": 8.2,
+        "avg_temp": 8.0,
         "max_temp": 13.9,
-        "total_rain": 144.6,
-        "rain_days": 12
+        "total_rain": 144.8,
+        "rain_days": 13
       }
     },
     "incheon": {
@@ -24534,12 +24558,17 @@
             "d": 20,
             "temp": -2.1,
             "rain": 0.0
+          },
+          {
+            "d": 21,
+            "temp": -0.1,
+            "rain": 0.3
           }
         ],
-        "avg_temp": 5.7,
+        "avg_temp": 5.4,
         "max_temp": 11.1,
-        "total_rain": 117.7,
-        "rain_days": 8
+        "total_rain": 118.0,
+        "rain_days": 9
       }
     },
     "gwangju": {
@@ -29271,9 +29300,14 @@
             "d": 20,
             "temp": 0.6,
             "rain": 0.0
+          },
+          {
+            "d": 21,
+            "temp": 2.2,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 8.7,
+        "avg_temp": 8.4,
         "max_temp": 16.3,
         "total_rain": 116.1,
         "rain_days": 12
@@ -34018,9 +34052,14 @@
             "d": 20,
             "temp": -0.7,
             "rain": 0.0
+          },
+          {
+            "d": 21,
+            "temp": 0.1,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 7.0,
+        "avg_temp": 6.7,
         "max_temp": 13.6,
         "total_rain": 123.4,
         "rain_days": 12
@@ -38755,12 +38794,17 @@
             "d": 20,
             "temp": 1.8,
             "rain": 9.1
+          },
+          {
+            "d": 21,
+            "temp": 2.6,
+            "rain": 0.3
           }
         ],
-        "avg_temp": 9.3,
+        "avg_temp": 8.9,
         "max_temp": 16.0,
-        "total_rain": 133.0,
-        "rain_days": 12
+        "total_rain": 133.3,
+        "rain_days": 13
       }
     },
     "cheongju": {
@@ -43507,9 +43551,14 @@
             "d": 20,
             "temp": -0.3,
             "rain": 0.0
+          },
+          {
+            "d": 21,
+            "temp": 0.9,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 7.2,
+        "avg_temp": 6.9,
         "max_temp": 14.1,
         "total_rain": 113.7,
         "rain_days": 12
