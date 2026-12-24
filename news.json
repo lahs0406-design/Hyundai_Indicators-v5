@@ -1,20 +1,6 @@
 {
   "dept": [
     {
-      "title": "백화점서 꽃핀 브리지 열풍…600여명이 함께 즐긴 현대백화점 브리지 챔...",
-      "date": "Wed, 23 Dec 2026 22:12:00",
-      "source": "m.sports.naver.com",
-      "url": "https://www.mk.co.kr/article/12241747",
-      "sub": ""
-    },
-    {
-      "title": "'5위면 만족?' 신동빈 구단주, 시즌 보고하는 감독에 따뜻한 격려+덕담...",
-      "date": "Wed, 23 Dec 2026 20:22:00",
-      "source": "m.sports.naver.com",
-      "url": "https://www.sportschosun.com/baseball/2026-12-23/202612230100137330010232",
-      "sub": ""
-    },
-    {
       "title": "'현백코어'부터 '어른 여자 룩'까지···\"연말 스타일링 이렇게\"",
       "date": "Wed, 23 Dec 2026 18:30:00",
       "source": "enewstoday.co.kr",
@@ -22,52 +8,66 @@
       "sub": ""
     },
     {
-      "title": "정용진의 이마트, 오프라인 성장판 넓힌다… 12년 만에 한 달 새 점포 3...",
-      "date": "Wed, 23 Dec 2026 18:30:00",
-      "source": "g-enews.com",
-      "url": "https://www.g-enews.com/view.php?ud=202612231826456770a96f092d0c_1",
-      "sub": ""
-    },
-    {
-      "title": "온라인 공세 속 오프라인으로 성장판 넓힌 정용진號 이마트, 본업 경쟁...",
-      "date": "Wed, 23 Dec 2026 18:06:00",
-      "source": "todaykorea.co.kr",
-      "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410898",
-      "sub": ""
-    },
-    {
-      "title": "신세계 남매경영 10년, 정용진은 오프라인 재편 성과 톡톡·정유경은 백...",
-      "date": "Wed, 23 Dec 2026 14:26:00",
-      "source": "popcornnews.net",
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=145211",
-      "sub": ""
-    },
-    {
-      "title": "[유통 브리프] 삼양그룹, 신세계까사, 유니클로, 애경산업",
-      "date": "Wed, 23 Dec 2026 01:02:00",
-      "source": "econovill.com",
-      "url": "https://www.econovill.com/news/articleView.html?idxno=761959",
-      "sub": ""
-    },
-    {
-      "title": "‘현백코어’의 힘…현대백화점 식품관 2030 매출 급증",
-      "date": "Wed, 16 Dec 2026 00:03:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.joongang.co.kr/article/25487858",
-      "sub": ""
-    },
-    {
-      "title": "유니클로, 희망브리지에 겨울철 재난 대응 성금 5억원 기탁",
-      "date": "Tue, 22 Dec 2026 18:32:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285979",
-      "sub": ""
-    },
-    {
       "title": "[단독] 깜빡 놓친 ‘현백 H 포인트’ 적립, 내년 2월부터는 못한다",
       "date": "Tue, 22 Dec 2026 16:04:00",
       "source": "n.news.naver.com",
       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745339&ref=A",
+      "sub": ""
+    },
+    {
+      "title": "롯데 타임빌라스 수성 공정률 50% 넘어…수성알파시티 정주 여건 개선 ...",
+      "date": "Tue, 15 Dec 2026 16:28:00",
+      "source": "hidomin.com",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=733968",
+      "sub": ""
+    },
+    {
+      "title": "다슈·클리오, 올리브영과 해리포터 마법 담은 뷰티 에디션 출시",
+      "date": "Thu, 24 Dec 2026 21:20:00",
+      "source": "slist.kr",
+      "url": "https://www.slist.kr/news/articleView.html?idxno=792375",
+      "sub": ""
+    },
+    {
+      "title": "﻿무신사, 강남·명동 편집숍 1월 영업 종료…오프라인 편집숍 전면 재...",
+      "date": "Thu, 24 Dec 2026 19:36:00",
+      "source": "mdtoday.co.kr",
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633674",
+      "sub": ""
+    },
+    {
+      "title": "강남·명동 접는 무신사…전문매장·공세 투트랙",
+      "date": "Thu, 24 Dec 2026 19:16:00",
+      "source": "newstopkorea.com",
+      "url": "https://www.newstopkorea.com/ko-kr/articles/49981",
+      "sub": ""
+    },
+    {
+      "title": "연월일시, 더현대 대구서 새해 팝업…'내 오행이 한 장의 그림으로'",
+      "date": "Thu, 24 Dec 2026 18:12:00",
+      "source": "gukjenews.com",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792687",
+      "sub": ""
+    },
+    {
+      "title": "\"물건만 파는 시대는 끝났다\"…정용진 '스타필드' 10년, 2.5억명 홀리고...",
+      "date": "Thu, 24 Dec 2026 16:06:00",
+      "source": "newsquest.co.kr",
+      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307754",
+      "sub": ""
+    },
+    {
+      "title": "세법 개정으로 커진 롯데지주 승계 청구서…광윤사선 신동빈 우호세력...",
+      "date": "Thu, 24 Dec 2026 15:14:00",
+      "source": "lkp.news",
+      "url": "http://www.lkp.news/news/articleView.html?idxno=87583",
+      "sub": ""
+    },
+    {
+      "title": "블랭킷도넛, 압구정 갤러리아백화점 고메494서 앙코르 팝업 진행",
+      "date": "Thu, 24 Dec 2026 09:00:00",
+      "source": "nbntv.co.kr",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029574",
       "sub": ""
     }
   ],
@@ -80,31 +80,10 @@
       "sub": ""
     },
     {
-      "title": "주주를 고객으로…롯데쇼핑, 주식 보유량 따라 쿠폰·백화점 라운지 이...",
-      "date": "Wed, 23 Dec 2026 17:09:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.donga.com/news/Economy/article/all/20261223/135255936/1",
-      "sub": ""
-    },
-    {
       "title": "북한 TV에 등장한 까르띠에 디자인 선글라스",
       "date": "Wed, 23 Dec 2026 16:31:00",
       "source": "n.news.naver.com",
       "url": "https://www.yna.co.kr/view/PYH20261223193000042?input=1196m",
-      "sub": ""
-    },
-    {
-      "title": "지큐 1월호 지큐코리아 커버 및 목차 공개(GQ Korea January 2027 issue with...",
-      "date": "Wed, 23 Dec 2026 15:47:00",
-      "source": "gqkorea.co.kr",
-      "url": "https://www.gqkorea.co.kr/2026/12/23/%ec%a7%80%ed%81%90-1%ec%9b%94%ed%98%b8-%ec%a7%80%ed%81%90%ec%bd%94%eb%a6%ac%ec%95%84-%ec%bb%a4%eb%b2%84-%eb%b0%8f-%eb%aa%a9%ec%b0%a8-%ea%b3%b5%ea%b0%9cgq-korea-january-2027-issue-with-rami-malek/?utm_source=naver&utm_medium=partnership",
-      "sub": ""
-    },
-    {
-      "title": "2027년 패션 트렌드 STRIDE…'진짜 서사' 가진 브랜드 뜬다",
-      "date": "Wed, 23 Dec 2026 14:50:00",
-      "source": "the-pr.co.kr",
-      "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63884",
       "sub": ""
     },
     {
@@ -129,49 +108,42 @@
       "sub": ""
     },
     {
-      "title": "1000만원 명품도 클릭 한 번에…백화점 명품 경쟁 온라인으로",
-      "date": "Thu, 24 Dec 2026 06:30:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.news1.kr/industry/distribution/6396717",
+      "title": "블랙핑크 지수, 첫 정규앨범 'blun' 티저",
+      "date": "Thu, 24 Dec 2026 19:44:00",
+      "source": "topstarnews.net",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308832",
       "sub": ""
     },
     {
-      "title": "트럼프, 로드리게스 '명품백' 보고 베네수 책임자로 점찍었다",
-      "date": "Thu, 24 Dec 2026 06:25:00",
+      "title": "'병원 이탈' 한학자 형량 늘었다…항소심서 징역 2년4개월",
+      "date": "Thu, 24 Dec 2026 19:34:00",
       "source": "n.news.naver.com",
-      "url": "https://www.yna.co.kr/view/AKR20261224008400087?input=1195m",
+      "url": "https://news.jtbc.co.kr/article/NB12334720?influxDiv=NAVER",
+      "sub": ""
+    },
+    {
+      "title": "2026 글로벌 패션 M&A '격렬'…브랜드 지형 이렇게 바뀌었다",
+      "date": "Thu, 24 Dec 2026 12:04:00",
+      "source": "ktnews.com",
+      "url": "http://www.ktnews.com/news/articleView.html?idxno=151162",
+      "sub": ""
+    },
+    {
+      "title": "배당 넘어… ‘주주할인’ 시대",
+      "date": "Thu, 24 Dec 2026 00:31:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.donga.com/news/Economy/article/all/20261223/135257765/2",
+      "sub": ""
+    },
+    {
+      "title": "Jefferies Cuts Kering Earnings Forecasts as Luxury Demand Slows",
+      "date": "Thu, 24 Dec 2026 00:06:00",
+      "source": "econotimes.com",
+      "url": "https://econotimes.com/Jefferies-Cuts-Kering-Earnings-Forecasts-as-Luxury-Demand-Slows-1789272",
       "sub": ""
     }
   ],
   "rate": [
-    {
-      "title": "경기관광공사, '경기도 DMZ 접경지역 협의체 워크숍' 개최",
-      "date": "Wed, 23 Dec 2026 21:08:00",
-      "source": "cnbnews.com",
-      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1030159",
-      "sub": ""
-    },
-    {
-      "title": "천호성 전북교육감 '중국 총영사' 접견",
-      "date": "Wed, 23 Dec 2026 20:40:00",
-      "source": "breaknews.com",
-      "url": "http://www.breaknews.com/1263488",
-      "sub": ""
-    },
-    {
-      "title": "부여군, 충남권 국립호국원 유치 확정 \"지역 숙원 풀었다\"",
-      "date": "Wed, 23 Dec 2026 17:40:00",
-      "source": "breaknews.com",
-      "url": "http://www.breaknews.com/1263383",
-      "sub": ""
-    },
-    {
-      "title": "[기획] 산청군, ‘유소년 축구’로 생활인구 잡는다",
-      "date": "Wed, 23 Dec 2026 17:40:00",
-      "source": "breaknews.com",
-      "url": "http://www.breaknews.com/1263400",
-      "sub": ""
-    },
     {
       "title": "‘남해 생태관광 핵심’ 남해바래길 탐방객 급감",
       "date": "Wed, 23 Dec 2026 15:17:00",
@@ -180,63 +152,84 @@
       "sub": ""
     },
     {
-      "title": "정비 현장 열고 남산 달렸다…아우디, 한 달 빠르게 2년 연속 '1만대'",
-      "date": "Wed, 23 Dec 2026 13:00:00",
+      "title": "[현장 리뷰] 외국인 발길 수도권·지역 '5대5'로… 관광공사, 3년 승부 건...",
+      "date": "Thu, 24 Dec 2026 23:16:00",
+      "source": "financialreview.co.kr",
+      "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47509",
+      "sub": ""
+    },
+    {
+      "title": "한국관광공사, 2029년 5:5 목표…지역관광·디지털 혁신 추진",
+      "date": "Thu, 24 Dec 2026 20:37:00",
       "source": "n.news.naver.com",
-      "url": "https://www.dailian.co.kr/news/view/1730678/?sc=Naver",
+      "url": "https://sports.khan.co.kr/article/202612242035003?pt=nv",
       "sub": ""
     },
     {
-      "title": "내가 본 방송이 수상작으로! '2026 방송미디어통신위원회 방송대상'",
-      "date": "Wed, 23 Dec 2026 12:38:00",
-      "source": "korea.kr",
-      "url": "https://www.korea.kr/news/reporterView.do?newsId=148977736&call_from=naver_news",
+      "title": "중국 우루무치서 메르스 확진·사망 발생…전남광주시, 감시·대응체계...",
+      "date": "Thu, 24 Dec 2026 20:24:00",
+      "source": "breaknews.com",
+      "url": "http://www.breaknews.com/1264010",
       "sub": ""
     },
     {
-      "title": "[기업 리포트] 방한객 2000만 돌파한 관광공사, 화려한 숫자 뒤 '고질적...",
-      "date": "Tue, 22 Dec 2026 09:14:00",
+      "title": "관광공사, 2029년 외래객 수도권·비수도권 방문 비중 5대5로",
+      "date": "Thu, 24 Dec 2026 19:15:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.newsis.com/view/NISX20261224_0003923555",
+      "sub": ""
+    },
+    {
+      "title": "한국관광공사 \"외래객 수도권·지역 방문 5대5 목표\"…과제도 산적",
+      "date": "Thu, 24 Dec 2026 18:52:00",
       "source": "bizwnews.com",
-      "url": "http://www.bizwnews.com/news/articleView.html?idxno=156034",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=156503",
       "sub": ""
     },
     {
-      "title": "“겨울에도 초록 풍경 보고 싶다면”…용인 한택식물원 호주온실",
-      "date": "Thu, 24 Dec 2026 06:34:00",
-      "source": "vegannews.co.kr",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=428990",
+      "title": "한국관광공사, 외래객 지역 방문 비중 2029년까지 5대5로 확대 추진",
+      "date": "Thu, 24 Dec 2026 18:26:00",
+      "source": "lawissue.co.kr",
+      "url": "https://www.lawissue.co.kr/view.php?ud=202612241517111124f34b3b3f63_12",
       "sub": ""
     },
     {
-      "title": "최길동 영덕군체육회장 당선인 “체육으로 군민 화합 이끌 터”",
-      "date": "Thu, 24 Dec 2026 06:22:00",
-      "source": "kbmaeil.com",
-      "url": "https://www.kbmaeil.com/article/20261223500803",
+      "title": "JCS chief inspects military readiness ahead of year-end holidays",
+      "date": "Thu, 24 Dec 2026 17:45:00",
+      "source": "n.news.naver.com",
+      "url": "https://en.yna.co.kr/view/AEN20261224008200315?input=2106m",
+      "sub": ""
+    },
+    {
+      "title": "“혈압·혈당 손쉽게 관리” 황제성이 쓰는 방법… 뭐야?",
+      "date": "Thu, 24 Dec 2026 10:38:00",
+      "source": "n.news.naver.com",
+      "url": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401132.html",
+      "sub": ""
+    },
+    {
+      "title": "들어가면 나올 수 없는 곳에 들어가다 [실크로드 기행② 파미르]",
+      "date": "Thu, 24 Dec 2026 07:50:00",
+      "source": "n.news.naver.com",
+      "url": "http://san.chosun.com/news/articleView.html?idxno=26399",
       "sub": ""
     }
   ],
   "asset": [
     {
-      "title": "연휴 앞둔 코스피, 반도체株 반등에 상승 무게…차익실현 경계",
-      "date": "Thu, 24 Dec 2026 06:44:00",
-      "source": "ebn.co.kr",
-      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735109",
+      "title": "충북 12월 소비자심리지수 102…1.8p ↓",
+      "date": "Thu, 24 Dec 2026 22:03:00",
+      "source": "n.news.naver.com",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747970&ref=A",
       "sub": ""
     },
     {
-      "title": "코스피·코스닥 전 거래일(23일) 주요공시는...씨메스로보틱스, 50억원 ...",
-      "date": "Thu, 24 Dec 2026 06:42:00",
-      "source": "pinpointnews.co.kr",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517471",
-      "sub": ""
-    },
-    {
-      "title": "나스닥 1.14% 반등…코스피 5300선 재도전",
-      "date": "Thu, 24 Dec 2026 06:40:00",
-      "source": "the-today.com",
-      "url": "https://www.the-today.com/news/articleView.html?idxno=95661",
+      "title": "할인 찾아 몰리는 성탄 전야‥소비자심리지수도 8개월 만에 최저",
+      "date": "Thu, 24 Dec 2026 20:26:00",
+      "source": "n.news.naver.com",
+      "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003066_37004.html",
       "sub": ""
     }
   ],
-  "updated": "2026.12.24 06:57"
+  "updated": "2026.12.25 06:52"
 }
